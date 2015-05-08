@@ -74,7 +74,7 @@ So two bounding boxes where created
             
 The purple one is located at the enemy’s lower body and the red one at its upper body. The idea is to check if mario’s feet are touching the red bounding box or his whole body is touching the purple bounding box. 
 
- 
+![Mario-collision](http://i.imgur.com/2R9mTVN.png)
 
 ### Red Collision (the box at the top of enemy)
 
