@@ -59,7 +59,7 @@ bo, to, righ, lef: For checking collision if it is bottom, top, right or left.
 
 Collisions in this game were designed for rectangle shapes which are only shapes used in this game. The collision detection reads through the shape’s corners (4) and find out which of those are intersecting with an object(platform, enemy, coin). At the same time it looks for neighbor corners if any are also intersecting with the object. This mechanism results in unique cases from all possible combinations of intersections of corners of a shape with the object. Set of conditions then perform commands that set the resulting position for the shape.
 
-## Enemy-Mario collision: 
+## Enemy-Mario collision
 
 The idea for this collision is that when Mario jumps on the enemy, the enemy will die, but if Mario runs into the enemy, then mario will also lose a HP.
 
@@ -99,11 +99,11 @@ Continuing, the if-statement we check to see if marioShape is intersecting with 
                     `enemyList.remove(i); `
                 `}`
 
-## Coins:
+## Coins
 
 In this game the coins do not have any reasonable purpose related to successfully finishing the game. They are however common elements in mario games and bring additional motivation to the players. The code for creating a coin is similar to creating mario character, enemies and power ups. 
  
-## Power ups:
+## Power ups
  
 In the game there is one type of power up that is adding additional power to mario which makes him invulnerable to next health dropping event (hitting enemy etc.). There are 2 power ups in the game and they look like small white-red mushrooms. Similar to enemies the mushrooms are removed if they intersect with Mario, turns him green and makes the boolean variable poweredup equal to true. Next time Mario intersects with an enemy poweredup becomes false and Mario is no longer invulnerable.  
 Animation:
@@ -140,12 +140,12 @@ The enemies are a bit different, since they do not respond directly to user inpu
             `else enemyWalkRight.draw(dragon.x, dragon.y);`
         `}`
  
-## GUI:
+## GUI
 
 The game has 3 main states (Menu, Game, Ending). In these states the player can navigate respectively. Enter key enters the game from Menu state. ESC key ends the game in Game state. Enter key reenters Menu state while in Ending state.
 
 In the Game state the players is provided 2 important information. Health remaining and number of coins he/she gathered. 
  
-## User Controls(character):
+## User Controls(character)
 
 A player is controlling the character by arrow keys and additional option of closing the game by ESC key.
